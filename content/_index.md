@@ -218,22 +218,22 @@ sections:
 
           <div class="varsha-person">
             <div class="varsha-person-head"><span class="varsha-person-name">Diana Pavelock</span><span class="varsha-person-dates">Mar 2025 – present</span></div>
-            <p class="varsha-person-topic">Multiple perspectives of sarcasm in LVLMs</p>
+            <p class="varsha-person-topic">Multiple Perspectives of Sarcasm in LVLMs</p>
           </div>
 
           <div class="varsha-person">
             <div class="varsha-person-head"><span class="varsha-person-name">Fan Wu</span><span class="varsha-person-dates">Jun 2026 – present</span></div>
-            <p class="varsha-person-topic">Cross-dataset emotion transfer under activation steering in LVLMs</p>
+            <p class="varsha-person-topic">Cross-Dataset Emotion Transfer under Activation Steering in LVLMs</p>
           </div>
 
           <div class="varsha-person">
             <div class="varsha-person-head"><span class="varsha-person-name">Payal Alameda</span><span class="varsha-person-dates">Oct 2026 – present</span></div>
-            <p class="varsha-person-topic">Questioning uncertainty-based hallucination reduction in LVLMs</p>
+            <p class="varsha-person-topic">Questioning Uncertainty-based Hallucination Reduction in LVLMs</p>
           </div>
 
           <div class="varsha-person">
             <div class="varsha-person-head"><span class="varsha-person-name">Usama Butt</span><span class="varsha-person-dates">Oct 2026 – present</span></div>
-            <p class="varsha-person-topic">Comprehension of multimodal communication in LVLMs with focus on gestures</p>
+            <p class="varsha-person-topic">Comprehension of Multimodal Communication in LVLMs with focus on gestures</p>
           </div>
 
           <div class="varsha-subheading">Completed Master's Students</div>
