@@ -22,7 +22,6 @@ main:
   - name: Contact
     url: /#contact
     weight: 50
-  # CV hidden until a new one is ready; restore by uncommenting and adding the PDF to static/uploads/
-  # - name: CV
-  #   url: /uploads/resume.pdf
-  #   weight: 60
+  - name: CV
+    url: /uploads/cv.pdf
+    weight: 60
